@@ -5,6 +5,6 @@ def relu(x) -> np.ndarray:
     Returns a NumPy array with the same shape as x.
     """
     # Write code here
-    
-    relu = np.maximum(0.0, np.array(x))
+    X = np.array(x, dtype = float)
+    relu = np.maximum(0.0, X)
     return relu
